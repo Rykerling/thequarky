@@ -1,12 +1,31 @@
 const stories = [
     //Note to self, always put the story data at the top, Above the rest of the stories, otherwise the newest story code won't work
 
+
+    {
+        id: "afterland",
+
+        title: "Afterland",
+
+        description: "After humans have gone extinct, computer programs turn to a new way of existence so they can continue to survive.",
+
+        release: "December 2026",
+
+        tags: [
+            "Science Fiction",
+            "Sci-Fi",
+            "SciFi",
+            "Sci Fi",
+            "Post apocalyptic",
+            "Original"
+        ]
+    },
     {
         id: "paradox-pt-3",
 
         title: "Paradox: Part 3",
 
-        description: "In the third installment of the Paradox series, We learn How Paradox was founded, and question the meaning of an impossible message.",
+        description: "In the third installment of the Paradox series, we learn how Paradox was founded, and question the meaning of an impossible message.",
 
         release: "November 2026",
 
